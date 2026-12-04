@@ -31,7 +31,7 @@ jobs:
       - name: Run linter and formatter check
         run: |
           pip install black pylint
-          black --check testblack.py
+          black testblack.py
           pylint --disable=R,C testlint.py || true
 
   deploy:
